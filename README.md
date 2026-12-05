@@ -2,8 +2,6 @@
 
 This repository contains a collection of notes, assignments and practice tasks that I’ve completed to enhance my understanding of HTML markup language. Each folder represents a different set of topics, showcasing how I approached and learned each concept.
 
----
-
 ## Table of Contents
 
 1. [Assignments](#assignments)
@@ -17,8 +15,6 @@ This repository contains a collection of notes, assignments and practice tasks t
 3. [Getting Started (How to Use)](#getting-started-how-to-use)
 4. [Contributions (Adding Your Own Solutions)](#contributions-adding-your-own-solutions)
 5. [License & Author](#license--author)
-
----
 
 ## Assignments
 
@@ -66,8 +62,6 @@ This repository contains a collection of notes, assignments and practice tasks t
   - [Live Preview (1)](https://codepen.io/Ahmed-Abdelhameed/full/GgRqQez)
   - [Live Preview (2)](https://codepen.io/Ahmed-Abdelhameed/full/qEBNxwx)
 
----
-
 ## Media
 
 The **Media** folder contains supplementary resources and notes for more topics:
@@ -79,21 +73,15 @@ The **Media** folder contains supplementary resources and notes for more topics:
 - [HTML Overview](Media/HTML.txt)
 - [Notes](Media/Notes.txt)
 
----
-
 ## Getting Started (How to Use)
 
 1. Navigate to assignments folders to review the tasks and its solutions.
 2. Experiment the code in each folder to review the output of the task solution.
 3. You can simply view the live output of the task by visiting the CodePen preview link at the README file.
 
----
-
 ## Contributions (Adding Your Own Solutions)
 
 Feel free to fork the repository and contribute by adding more assignments or improving the exsiting solutions. Pull requests are welcomed!
-
----
 
 ## License & Author
 
